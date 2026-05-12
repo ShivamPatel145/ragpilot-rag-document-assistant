@@ -1,0 +1,14 @@
+langchain
+python-dotenv
+langchain-openai
+langchain-cohere
+langchain-google-genai
+langchain-text-splitters
+rank_bm25
+openai
+streamlit
+python-dotenv
+bs4
+cohere
+faiss-cpu
+pypdf
